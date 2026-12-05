@@ -4,24 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
+    <nav>
+        <a href="/">Home</a>
+        <a href="/contact">Contact</a>
+        <a href="/products">Product</a>
+    </nav>
 
-    <form action="">
-        <label for="">Name</label>
-        <input type="text" name="" id="">
+    <div class="container">
+        <h1>Contact Us</h1>
+        <form action="">
 
+            <div>
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name">
+            </div>
 
-        <label for="">Email Address</label>
-        <input type="email">
+            <div>
+                <label for="email">Email Address</label>
+                <input type="email" name="email" id="email">
+            </div>
 
-        <label for="">Description</label>
-        <textarea name="" id=""></textarea>
+            <div>
+                <label for="description">Description</label>
+                <textarea name="description" id="description"></textarea>
+            </div>
 
-        <button>Submit</button>
+            <button type="submit">Submit</button>
 
-    </form>
-    
+        </form>
+    </div>
+
 </body>
 </html>
